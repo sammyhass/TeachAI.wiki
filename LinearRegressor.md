@@ -1,4 +1,5 @@
 ### `TeachAI.LinearRegressor`
+_Create a simple linear regression model_
 
 #### Initialisation
 ```python
