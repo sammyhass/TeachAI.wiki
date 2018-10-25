@@ -1,4 +1,4 @@
-### TeachAI.NeuralNetwork
+### `TeachAI.NeuralNetwork`
 
 ### Initialisation
 ```python
