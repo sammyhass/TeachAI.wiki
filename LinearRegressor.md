@@ -1,4 +1,4 @@
-### TeachAI.LinearRegressor
+### `TeachAI.LinearRegressor`
 
 #### Initialisation
 ```python
