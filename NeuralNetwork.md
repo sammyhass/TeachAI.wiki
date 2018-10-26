@@ -20,5 +20,5 @@ nn = TeachAI.NeuralNetwork(architecture=[2, 4, 2]: list)
 * ```python
    predict(x: list) : list
   ```
-  * Predicts x to y 
+  * Predicts x based on model trained in fit
 
