@@ -15,7 +15,7 @@ nn = TeachAI.NeuralNetwork(architecture=[2, 4, 2]: list)
   * _Example_
     ```python
      nn = TeachAI.NeuralNetwork([2, 4, 1])
-     nn.fit([[[1], [2]]], [[[1]]], 0.01)
+     nn.fit([[1, 2]], [[1]], 0.01)
      ```
 * ```python
    predict(x: list) : list
