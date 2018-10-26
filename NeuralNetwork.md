@@ -14,8 +14,8 @@ nn = TeachAI.NeuralNetwork(architecture=[2, 4, 2]: list)
   * Fit xs to ys with neural network
   * _Example_
     ```python
-     nn = TeachAI.NeuralNetwork([2, 4, 2])
-     nn.fit([[[1], [2]]], [[[3], [4]]], 0.01)
+     nn = TeachAI.NeuralNetwork([2, 4, 1])
+     nn.fit([[[1], [2]]], [[[1]]], 0.01)
      ```
 * ```python
    predict(x: list) : list
