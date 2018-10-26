@@ -7,7 +7,7 @@ nn = TeachAI.NeuralNetwork(architecture=[2, 4, 2]: list)
 ```
   * Architecture must be a list of length 3
 
-### Methods
+### Methods
 * ```python
   fit(xs: list, ys: list, lr=0.01: float)
    ```
