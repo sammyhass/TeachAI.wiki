@@ -3,13 +3,12 @@ _Create a simple three-layer architecture_
 
 ### Initialisation
 ```python
-nn = TeachAI.NeuralNetwork(architecture=[2, 4, 2]: list)
+nn = TeachAI.NeuralNetwork(input_nodes: int, hidden_nodes: int, output_nodes: int)
 ```
-  * Architecture must be a list of length 3
 
 ### Methods
 * ```python
-  fit(xs: list, ys: list, lr=0.01: float)
+  fit(xs: list, ys: list, lr=0.01: float, epochs=10: int)
    ```
   * Fit xs to ys with neural network
   * _Example_
